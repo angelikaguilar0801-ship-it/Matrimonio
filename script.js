@@ -57,7 +57,13 @@ const invitados = {
 
     "leidy hernandez": "🌸 Hola Leidy Hernández, te esperamos a ti, tu esposo e hijos para celebrar juntos este día tan especial. 💕✨ Total asistentes: 3 👨‍👩‍👧",
 
-    "henry chaparro": "🌷 Hola Henry Chaparro, te esperamos a ti, tu esposa e hijos con mucho cariño en nuestra boda. 💍💕 Total asistentes: 3 👨‍👩‍👧"
+    "henry chaparro": "🌷 Hola Henry Chaparro, te esperamos a ti, tu esposa e hijos con mucho cariño en nuestra boda. 💍💕 Total asistentes: 3 👨‍👩‍👧",
+    
+    "Alvaro Diaz Cruz": "🌷  Hola Alvaro Diaz Cruz, te esperamos con mucho cariño en nuestra boda. 💕✨ Total asistentes: 1",
+
+    "Jasbleidy Gutierrez ": "🌷 Hola Jasbleidy Gutierrez, te esperamos a ti y a tus hijos con mucho cariño en nuestra boda. 💍💕 Total asistentes: 3 👨‍👩‍👧",
+
+    "Jose Gutierrez ": "🌷 Hola Jose Gutierrez, te esperamos a ti, tu esposa e hijos con mucho cariño en nuestra boda. 💍💕 Total asistentes: 3 👨‍👩‍👧"
 
 };
 
